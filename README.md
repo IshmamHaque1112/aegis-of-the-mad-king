@@ -15,13 +15,14 @@ The world doesn't wait for you. Armies march along real roads and lay siege to t
 - **Desktop app (Windows, macOS, Linux):** run the **Desktop builds** workflow in GitHub Actions, or build locally with `cd desktop && npm install && npm run dist`.
 - **Android app:** run the **Android APK** workflow, or build locally with `cd mobile && npm install && npm run android`, then open `mobile/android` in Android Studio. For iOS, run `npm run ios` on a Mac.
 
-**Controls:** Tap a far tile to walk there. Tap anything to see what you can do with it. Long-press or right-click shows every option.
+**Controls:** Tap where you want to go and you walk there. Tap a person to talk, a tree to chop it, a well to drink, a door to open it, or an animal or enemy to shoot it if your bow or gun is ready. If it's far away, you walk over first. Walking into things does the same: you swim straight into deep water and step past townsfolk. You're only warned when something is truly dangerous, such as swimming in heavy armour. The gold button on the map always shows the best thing to do where you stand (pick up, talk, chop, go down the stairs), and pressing it does it. Long-press or right-click anything to see every option. On desktop, hovering over the map shows what's there and what a click will do.
 
 On a keyboard:
 - Move with the arrows, numpad, or `hjklyubn`.
-- `Space` acts on your own tile, and `.` waits.
+- `E` or `Enter` does the gold button's action, `T` talks to whoever is next to you, and `G` picks up.
+- `Space` lists everything you can do here, and `.` waits.
 - `i` pack, `m` magic, `c` craft, `B` build, `s` sneak, `M` map, `J` journal, `C` character, `L` legends, `F` fish.
-- `+`/`-` zoom, and `1`–`9` pick dialogue options.
+- `+`/`-` zoom. In menus, `1`–`9` pick an option (the number shows beside it) and `Esc` or a click outside closes.
 
 ## A living world
 
